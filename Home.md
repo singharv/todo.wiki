@@ -1,4 +1,4 @@
-GitHub Pages is a service provided by GitHub that allows you to host websites directly from your GitHub repositories. It's a great way to showcase your projects, create documentation, or even host a personal blog. Here are some key points about GitHub Pages:
+# GitHub Pages is a service provided by GitHub that allows you to host websites directly from your GitHub repositories. It's a great way to showcase your projects, create documentation, or even host a personal blog. Here are some key points about GitHub Pages:
 
 ### Features of GitHub Pages:
 - **Free Hosting**: GitHub Pages offers free hosting for your static websites.
