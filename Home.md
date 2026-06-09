@@ -31,6 +31,6 @@
 ### Resources:
 - GitHub Pages Documentation
 - Jekyll Documentation
-- This is demo for change
+- This is demo for change..
 
 [Create First Pipeline](https://learn.microsoft.com/en-us/azure/devops/pipelines/create-first-pipeline?view=azure-devops&tabs=net%2Cbrowser)
